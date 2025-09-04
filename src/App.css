@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Carrois+Gothic+SC&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bree Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  
+  margin: 0;
+   padding: 0;
+   
+   
+   line-height: 1.6;
+}
+
+.home-container {
+    background-color: rgb(175, 83, 218);
+    height: auto;
+    padding-bottom: 50px;
+}
+
+@media screen and (max-width: 768px) {
+    .home-container {
+        height: auto;
+        padding-bottom: 20px;
+    }
+}
+
+.home-heading {
+    color: white;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 40px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    flex-wrap: wrap;
+    gap: 50px;
+    
+    margin: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    .cards-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+.cards {
+    background-color: #ffffff;
+    width: 600px;
+    height: 300px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: 3px solid #ffffff30;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media screen and (max-width: 768px) {
+    .cards {
+        width:350px;
+        height: 200px;
+    }
+}
+
+.game-image {
+    width: 200px;
+    
+}
+
+@media screen and (max-width: 768px) {
+    .game-image {
+        width: 150px;
+        
+    }
+}
+
+.cards-heading {
+    font-size: 30px;
+    color: #223a5f;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+    margin: 0;
+}
+
+.cards-heading-rock{
+    font-size: 30px;
+    color: #223a5f;
+    font-family: 'Bree Serif';
+    font-weight: 900;
+}
+
+@media screen and (max-width: 768px) {
+    .cards-heading {
+        font-size: 24px;
+    }
+    .cards-heading-rock{
+        font-size: 24px;
+    }
+}

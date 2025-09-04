@@ -1,0 +1,391 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Carrois+Gothic+SC&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bree Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  
+  margin: 0;
+   padding: 0;
+   font-family: 'Poppins', sans-serif;
+   
+   line-height: 1.6;
+}
+
+.emoji-item {
+  width: 15%;
+  height: 60px;
+  list-style-type: none;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  
+  margin: 3px;
+  
+}
+
+.emoji-btn {
+  background-color: #ffffff33;
+  cursor: pointer;
+  outline: none;
+  width: 100%;
+  height: 56px;
+  border: 3px solid #ffffff30;
+  border-radius: 15px;
+}
+.emoji-icon {
+  width: 30px;
+}
+
+
+@media screen and (min-width: 768px) {
+  .emoji-item {
+    width: 24%;
+    height: 150px;
+  }
+  .emoji-btn {
+    height: 147px;
+    
+  }
+  .emoji-icon {
+    width: 100px;
+  }
+}
+
+
+
+/* Write your code here. */
+.app-container {
+  
+  display: flex;
+  flex-direction: column;
+  background-image: linear-gradient(
+    to bottom right,
+    #9796f0 0.5%,
+    #fbc7d4 150%
+  );
+  min-height: 100vh;
+}
+
+.emoji-game-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  
+  padding: 20px;
+  
+}
+.emojis-list-container {
+  
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 90%;
+  
+  margin: auto;
+  padding: 0px;
+  max-width: 1000px;
+  list-style-type:none
+}
+
+/* Write your code here. */
+.nav-bar-container {
+  display: flex;
+  justify-content: center;
+  background-color: #ffffff33;
+  padding: 8px;
+}
+
+.title-with-score-container {
+  display: flex;
+  justify-content: space-between;
+  flex-basis: 80%;
+  max-width: 1000px;
+}
+.logo-and-title-container {
+  display: flex;
+  align-items: center;
+}
+
+.emoji-logo {
+  width: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .emoji-logo {
+    width: 48px;
+  }
+}
+.title {
+  color: #fff;
+  font-family: 'Bree Serif';
+  font-size: 24px;
+  font-weight: bold;
+}
+
+@media screen and (min-width: 768px) {
+  .title {
+    font-size: 24px;
+  }
+}
+
+.scores-container {
+  display: flex;
+}
+.score {
+  color: #fff;
+  font-family: 'Bree Serif';
+  font-size: 16px;
+  font-weight: 500;
+  margin-left: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .score {
+    font-size: 24px;
+    margin-left: 32px;
+  }
+}
+
+
+/* Write your code here. */
+.win-or-lose-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff33;
+  width: 85%;
+  border: 3px solid #ffffff30;
+  border-radius: 24px;
+  margin: auto;
+  padding: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .win-or-lose-card {
+    width: 80%;
+    padding: 32px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .win-or-lose-card {
+    width: 70%;
+    flex-direction: row;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .win-or-lose-card {
+    width: 60%;
+  }
+}
+
+.details-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  order: 1;
+}
+
+@media screen and (min-width: 992px) {
+  .details-section {
+    order: 0;
+  }
+}
+
+.game-status {
+  color: #fff;
+  font-family: 'Bree Serif';
+  font-size: 32px;
+  font-weight: bold;
+}
+
+@media screen and (min-width: 992px) {
+  .game-status {
+    font-size: 64px;
+  }
+}
+
+.current-score-label {
+  text-align: center;
+  color: #fff;
+  font-family: 'Bree Serif';
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0px;
+}
+
+@media screen and (min-width: 992px) {
+  .current-score-label {
+    font-size: 36px;
+  }
+}
+
+.current-score-value {
+  text-align: center;
+  color: #6a59ff;
+  font-family: 'Bree Serif';
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0px;
+}
+@media screen and (min-width: 992px) {
+  .current-score-value {
+    font-size: 48px;
+  }
+}
+.play-again-button {
+  color: #3d3d3d;
+  background-color: #ffce27;
+  font-family: 'Bree Serif';
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  margin: 16px;
+  padding: 16px;
+  padding-right: 24px;
+  padding-left: 24px;
+  cursor: pointer;
+  outline: none;
+}
+
+.image-section {
+  display: flex;
+  justify-content: center;
+  order: 0;
+}
+@media screen and (min-width: 992px) {
+  .image-section {
+    order: 1;
+  }
+}
+
+.win-or-lose-image {
+  width: 150px;
+  height: 200px;
+}
+
+@media screen and (min-width: 992px) {
+  .win-or-lose-image {
+    width: 350px;
+    height: 450px;
+  }
+}
+
+
+.top-container {
+  
+  display: flex;
+
+  justify-content: space-around;
+  flex-basis: 80%;
+  max-width: 1000px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  margin-left: 160px;
+  width: 85%;
+}
+
+@media screen and (max-width: 768px) {
+  .top-container {
+    margin-left: 0px;
+    width: 100%;
+  }
+}
+
+.back-button-emoji {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  color: #40434d;
+  
+}
+
+.popup-container {
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trigger-button-emoji {
+  font-size: 16px;
+  font-family: 'Bree Serif';
+  font-weight: 400;
+  color: #40434d;
+  padding: 8px 15px;
+  margin: 8px;
+  background-color: transparent;
+  border: 2px solid #40434d;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+}
+
+.popup-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+  border-radius: 10px;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  width: 80vw;   /* full window width */
+  height: 70vh;  /* full window height */
+  background: #fff; /* background color */
+  z-index: 9999;
+  padding: 20px;
+  overflow-y: auto; /* enable scroll if content is long */
+}
+
+.rules-container {
+  display: flex;  
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  
+  margin-left: 20px;  
+  font-family: 'Bree Serif';
+  color: #223a5f; 
+  font-size: 16px;
+  font-weight: 400; 
+  line-height: 1.5;
+  
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #223a5f;
+  width: 100%;
+}
+
+.rules-heading {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  
+}
+
+.rules-list-container {
+   padding-left: 20px; 
+   margin-top: 0px;
+   
+}
+
+.rules-list-item {
+  margin-bottom: 8px;
+  font-size: 16px;  
+}
+
+.close-button {
+   border: none;
+  cursor: pointer;
+  outline: none;
+  background-color: transparent;
+}
